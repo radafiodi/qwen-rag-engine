@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/*
+!data/.gitkeep
+*.gguf
+*.safetensors
+*.bin
+.DS_Store
